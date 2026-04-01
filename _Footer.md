@@ -10,6 +10,7 @@ Uses for in game
 -	Walking through a busy corridor and you need to get through so the tiles are people I guess
 
 3.	Sliding puzzle version 2
+ 
 Example 1: https://www.youtube.com/watch?v=69nRe_CYUXY – Dungeon Slime
 
 Example 2: https://www.youtube.com/watch?v=vjMPYj_gNB8 – Skylanders XD
