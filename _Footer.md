@@ -11,6 +11,7 @@ Uses for in game
 
 3.	Sliding puzzle version 2
 Example 1: https://www.youtube.com/watch?v=69nRe_CYUXY – Dungeon Slime
+
 Example 2: https://www.youtube.com/watch?v=vjMPYj_gNB8 – Skylanders XD
 
 Uses for in game
