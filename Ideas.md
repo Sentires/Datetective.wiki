@@ -4,7 +4,7 @@ A spot to keep all our ideas for game aspects
 
 [Puzzle.Ideas.-.Alana.txt](https://github.com/user-attachments/files/26398112/Puzzle.Ideas.-.Alana.txt)
 
-#Puzzle Ideas - Alana
+# Puzzle Ideas - Alana
 For Crime Scene:
 Connect wire to turn lights on at crime seen so can see.
 Untangle the wires (move one at a time).
@@ -28,7 +28,7 @@ Baker- Where have to cut a odd shape bread and fit it into a box, only have a ce
 
 
 
-#Puzzles Ideas - Steph
+# Puzzles Ideas - Steph
 1.	Connect 4
 You play against the clown in order to start the integration you must beat them 3 times in a row to win, if you don’t they just keep prompting you to play the game until you eventually win
 
