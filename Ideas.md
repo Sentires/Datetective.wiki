@@ -24,7 +24,7 @@ Both- Some form of amount of liquid game, have a 8, 5 and 3 litre, 8 is full and
 
 Clown- Similar to move matches game to change a shape, but move balloon parts so showing interest in what the clown does (increasing the clown affection for you? Allows you to go on the date with the clown, along with having enough evidence that links to the clown first)
 
-Baker- Where have to cut a odd shape bread and fit it into a box, only have a certain amount of cuts to use and have to reassemble it in the box a certain way (https://www.youtube.com/watch?v=g5_MaTsT8qI)(increasing the bakers affection for you as showing interest in there job while also being a present for them? Allows you to go on the date with the baker, along with having enough evidence that links to the baker first)
+Baker- Where have to cut a odd shape bread and fit it into a box, only have a certain amount of cuts to use and have to reassemble it in the box a certain way (https://www.youtube.com/watch?v=g5_MaTsT8qI) (increasing the bakers affection for you as showing interest in their job while also being a present for them? Allows you to go on the date with the baker, along with having enough evidence that links to the baker first)
 
 
 
