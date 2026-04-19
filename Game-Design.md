@@ -6,7 +6,7 @@ Player:
 
 UI:
 - Menus
-Date Scenes
+- Date Scenes:
 - Suspect text
 - Response options
 - Affection and Suspicion level bars
@@ -59,7 +59,7 @@ Sliding
 
 - Affection levels: +1, -1
 - Suspicion levels: +1, -1
-Dialogue: 4 options each resulting in the suspect changing emotions and Affection, Suspicion levels while providing the player with clues/ ideas on if they did it or not based on their responses and reactions
+- Dialogue: 4 options each resulting in the suspect changing emotions and Affection, Suspicion levels while providing the player with clues/ ideas on if they did it or not based on their responses and reactions
 - If suspicion level full the date ends
 - If suspicion level 0 they give more useful answers as less suspicious of you
 - If attraction level full they tell you more
