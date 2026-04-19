@@ -69,8 +69,10 @@ Dialogue: 4 options each resulting in the suspect changing emotions and Affectio
 # First Five Minutes
 Learning stage:
 The player starts in their office where they can learn the game mechanics how to interact with objects which is by pressing the I key on their keyboard and movement. As the first thing they will be directed to do through a phone call is to access their computer, which leads to the first puzzle putting pieces of a ripped-up code together using the mouse to drag the piece allowing players to learn the dragging mechanic used for puzzles.
+
 Crime scene stage:
 Once at the crime scene the room is dark, as they come across the first puzzle a maze they must traverse with a torch to get to the electrical box to turn the lights on to be able to see the room. Once at the electrical box you get a new puzzle which will turn on the lights. Then the player is left to explore the crime scene for clues collecting evidence which is stored in their evidence menu for later viewing if they need to, which they can access by pressing the Q key on their keyboard. While searching they may come across the sliding puzzle having to unlock a door or move trash around to find a major piece of evidence, likely the murder weapon.
+
 Date stage:
 Once you have enough evidence you commence dating your suspects to find out more information, perhaps find motives? During the date you have 4 options come up in what you can respond with when talking to your date. Each response could have positive or negative affect either increasing or decreasing the suspects affection or suspicion of you, which would change how they respond to you and how much information you can get out of them.
 
