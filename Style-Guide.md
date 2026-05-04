@@ -15,3 +15,10 @@ Areas and props related to Juno should reflect this aesthetic to an extent.
 BAKER – BRIAR 
 A lovely young lady working at a pink and cutely themed bakery. Very pink, very loving, I’m sure that her love doesn’t go too far in any way. The bakery she works at stands out amongst its competitors thanks to its strong branding, as such it has a bit of leeway with also standing out against the rest of the city’s muted colours.
 Areas and props related to Briar should reflect this aesthetic to an extent.
+
+
+<img width="1044" height="409" alt="image" src="https://github.com/user-attachments/assets/9272b018-374b-4fd7-9f62-d83554525be7" />
+CLOWN – JESTAR (civilian name TBA)
+An up-and-coming clown who somehow wound up getting a job in an aquarium of all places. He’s a bit timid for the type of role he aims to play, but he’s got the spirit!
+Areas and props related to Jestar should reflect this aesthetic to an extent.
+
