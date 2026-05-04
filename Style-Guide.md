@@ -1,5 +1,5 @@
-MOODBOARDS AND COLOURS
-– 
+MOODBOARDS AND COLOURS <br>
+– <br>
 General Setting
 <img width="902" height="433" alt="image" src="https://github.com/user-attachments/assets/65279ae0-2760-4252-af2d-2b8c861b33ac" />
 A slightly older fashioned city that is coated in muted, warm colours. Technology is up to date, the city just hasn’t gone through modernised changes, pretty common in Europe <br>
