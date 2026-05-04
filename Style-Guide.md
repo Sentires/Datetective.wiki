@@ -48,6 +48,12 @@ Pixel art scenes are displayed in a fixed top-down angle, with objects on a slig
 Linework in this scale should be no thicker than 1px. Its colour should vary and be based on the surrounding colours (e.g. brown lines for blonde hair) <br>
 Linework does not need to be 100% connected, gaps can be substituted with inner colours to create nicer shapes <br>
 <img width="902" height="378" alt="image" src="https://github.com/user-attachments/assets/52b4c60b-2345-48e5-9a1b-37fe121df8f5" /> <br>
+If working with screen resolution (1080 x 1920) the 1 pixel rule is not applicable, in this case, import an existing asset drawn in 64px x 64px, upscale it to the desired size, and use the thickness of the upscaled lines as reference. Due to how Aseprite upscaling works, the lines will likely be inconsistent in thickness, and you may need to use your own judgement to find a middle ground between the different thicknesses <br>
+<img width="904" height="591" alt="image" src="https://github.com/user-attachments/assets/5adcfc8c-008e-4efc-9abc-e2f879386ec4" /> <br>
+<img width="896" height="521" alt="image" src="https://github.com/user-attachments/assets/30a9199a-248f-49e0-89aa-f6c6411f0ff0" /> <br>
+When upscaling, please correct any glaring errors as shown above. Upscaled sprite should only be used during the 1st semester/prototyping stages, for final release I (Chantal) am happy to redraw character profiles/assets where needed for a more professional look <br>
+
+
 
 
 
