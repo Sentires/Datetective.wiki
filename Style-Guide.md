@@ -52,9 +52,11 @@ If working with screen resolution (1080 x 1920) the 1 pixel rule is not applicab
 <img width="904" height="591" alt="image" src="https://github.com/user-attachments/assets/5adcfc8c-008e-4efc-9abc-e2f879386ec4" /> <br>
 <img width="896" height="521" alt="image" src="https://github.com/user-attachments/assets/30a9199a-248f-49e0-89aa-f6c6411f0ff0" /> <br>
 When upscaling, please correct any glaring errors as shown above. Upscaled sprite should only be used during the 1st semester/prototyping stages, for final release I (Chantal) am happy to redraw character profiles/assets where needed for a more professional look <br>
-
-
-
-
-
-
+– <br>
+‘SMOOTH’ ART RULES <br>
+– <br>
+‘Smooth’ art refers to digital art not limited to the 64px x 64px scale <br>
+Asset files should be larger than their proportionate size on the screen (1920px x 1080px) rather than smaller, as scaling down does not create blurry assets the way scaling up does <br>
+<img width="540" height="494" alt="image" src="https://github.com/user-attachments/assets/6066df07-52cd-43b7-9eb9-5c39edaff8ec" /> <br>
+E.g. this sprite will only take up roughly a third of the screen’s height, around 360px tall, yet the original file is 1103px tall <br>
+INFORMATION REGARDING BRUSHES TO USE TBA NEXT SEMESTER AS CURRENT ASSETS ARE JUST PLACEHOLDERS
