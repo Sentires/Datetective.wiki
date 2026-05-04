@@ -19,7 +19,7 @@ Areas and props related to Briar should reflect this aesthetic to an extent.
 <img width="1044" height="409" alt="image" src="https://github.com/user-attachments/assets/9272b018-374b-4fd7-9f62-d83554525be7" />
 CLOWN – JESTAR (civilian name TBA) <br>
 An up-and-coming clown who somehow wound up getting a job in an aquarium of all places. He’s a bit timid for the type of role he aims to play, but he’s got the spirit!
-Areas and props related to Jestar should reflect this aesthetic to an extent.
+Areas and props related to Jestar should reflect this aesthetic to an extent. <br>
 – <br>
 MYSTERY THIRD LOVE INTEREST – TBA <br>
 – <br>
