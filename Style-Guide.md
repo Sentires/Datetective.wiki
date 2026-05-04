@@ -36,4 +36,19 @@ Avoid using pure black, pure white and extremely vivid colours unless absolutely
 Colour palettes for characters/consistently occurring assets should use the same hex codes if using neutral lighting (naturally this does not apply for scenes with specific lighting)<br>
 **PIXEL ART RULES **<br>
 – <br>
-MOST IMPORTANT - We are working with 64px by 64px tiles
+MOST IMPORTANT - We are working with 64px by 64px tiles <br>
+Notably, this DOES NOT limit each asset to fitting within a single tile, with the exception of character sprites <br>
+Splitting assets into 4 tiles may be necessary for creating visually appealing overlap/avoiding elements such as furniture looking flat against walls <br>
+<img width="931" height="352" alt="image" src="https://github.com/user-attachments/assets/85fc720e-e857-4123-8aa1-926acb8627b7" /> <br>
+<img width="460" height="378" alt="image" src="https://github.com/user-attachments/assets/e81b7168-bf4f-4bd5-8b7a-8669d47727cd" /> <br>
+NOTE: each tile DOES NOT have to be filled to its edges in order to function, ‘half tiles’ are still functional and can be utilised for adding extra depth to object as shown above, where only the middle square is a full tile <br>
+<img width="676" height="633" alt="image" src="https://github.com/user-attachments/assets/ee3c8883-82bf-4790-8bef-edcc57888c96" /> <br>
+Pixel art scenes are displayed in a fixed top-down angle, with objects on a slight angle in which you can see the top and side surfaces of them as seen above. Character sprites do not follow this perspective but are instead flat and front facing <br>
+
+Linework in this scale should be no thicker than 1px. Its colour should vary and be based on the surrounding colours (e.g. brown lines for blonde hair) <br>
+Linework does not need to be 100% connected, gaps can be substituted with inner colours to create nicer shapes <br>
+<img width="902" height="378" alt="image" src="https://github.com/user-attachments/assets/52b4c60b-2345-48e5-9a1b-37fe121df8f5" /> <br>
+
+
+
+
