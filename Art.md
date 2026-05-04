@@ -1,5 +1,3 @@
-* Art Lead - Chantal
-* TODO - Add context
 # Style Guide
 MOODBOARDS AND COLOURS <br>
 – <br>
