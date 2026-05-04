@@ -1,5 +1,5 @@
 MOODBOARDS AND COLOURS
-
+– 
 General Setting
 <img width="902" height="433" alt="image" src="https://github.com/user-attachments/assets/65279ae0-2760-4252-af2d-2b8c861b33ac" />
 A slightly older fashioned city that is coated in muted, warm colours. Technology is up to date, the city just hasn’t gone through modernised changes, pretty common in Europe <br>
@@ -28,8 +28,8 @@ MYSTERY THIRD LOVE INTEREST – TBA <br>
 – <br>
 VICTIM – TBA <br>
 – <br>
-GENERAL COLOUR PALETTE RULES
-
+GENERAL COLOUR PALETTE RULES <br>
+– <br>
 Avoid using pure black, pure white and extremely vivid colours unless absolutely necessary for contrast
 <img width="266" height="327" alt="image" src="https://github.com/user-attachments/assets/06ebcba8-1e60-4ce1-838f-113fe092749f" /> <br>
 Colour palettes for characters/consistently occurring assets should use the same hex codes if using neutral lighting (naturally this does not apply for scenes with specific lighting)
