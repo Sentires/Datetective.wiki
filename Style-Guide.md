@@ -6,7 +6,7 @@ A slightly older fashioned city that is coated in muted, warm colours. Technolog
 
 
 <img width="979" height="389" alt="image" src="https://github.com/user-attachments/assets/c6b8a6d0-1858-46b1-9488-628e1ee3c0e7" />
-DETECTIVE – JUNO
+DETECTIVE – JUNO <br>
 Juno dresses and even acts a bit like an old-fashioned detective, they think it makes them way cooler. Their aesthetic most closely resembles the general setting in terms of colours and style, making them not stand out too much as they are not the focus of the narrative but more of a self insert for the player. 
 Areas and props related to Juno should reflect this aesthetic to an extent.
 
