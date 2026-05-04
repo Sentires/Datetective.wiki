@@ -1,3 +1,4 @@
+* Art Lead - Chantal 
 # Style Guide
 MOODBOARDS AND COLOURS <br>
 – <br>
