@@ -14,11 +14,16 @@ UI:
 - Suspect text
 - Response options
 - Affection and Suspicion level bars
+- Evidence level bar
 - Information Pop-Up instructions
+
+NPC: 
+- Their view of you, suspicion/ affections affect how useful what they say is
+- Visual reactions/ emotions during dialogue scenes
 
 Cameras:
 One for each art style type
-- rpg smooth: talking scenes with characters
+- RPG smooth: talking scenes with characters
 - puzzles and environment pixel art
 
 # Menus
@@ -73,6 +78,8 @@ Sliding
 - If suspicion level 0 they give more useful answers as less suspicious of you
 - If attraction level full they tell you more
 - If attraction level 0 they leave the date
+
+<img width="3508" height="2480" alt="Verticle Slice" src="https://github.com/user-attachments/assets/d2f011e2-11da-4d42-9e1e-a8d1baf92ed3" />
 
 
 # First Five Minutes
