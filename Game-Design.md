@@ -85,5 +85,6 @@ Date stage: Once you have enough evidence from the crime scene you commence dati
 
 Why keep playing: You can go on longer dates develop deeper relationships with the suspects learn more about them through more interactions and dialogue choices with them, possibly find a whole new suspect. Challenge yourself with different level difficulties of the puzzle types there is, as well as new puzzles. All to find the murderer and decide what you’ll do with them next.
 
-<img width="2343" height="4721" alt="image" src="https://github.com/user-attachments/assets/d186228b-09b3-4984-bde9-a4e665b7c8f9" />
+
+<img width="3508" height="2480" alt="Game_Flow" src="https://github.com/user-attachments/assets/85cd386a-36fd-4329-80dc-5e1a2bd0db0a" />
 
