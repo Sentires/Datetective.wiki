@@ -1,7 +1,7 @@
 # Mechanics
 
 Player:
-- Movement: Up, Down, Left, Right
+- Movement: Up, Down, Left, Right Arrows or WASD keys
 - Interaction (I)
 
 Puzzles:
@@ -79,7 +79,8 @@ Sliding
 - If attraction level full they tell you more
 - If attraction level 0 they leave the date
 
-<img width="3508" height="2480" alt="Verticle Slice" src="https://github.com/user-attachments/assets/d2f011e2-11da-4d42-9e1e-a8d1baf92ed3" />
+
+<img width="3254" height="1657" alt="Verticle Slice" src="https://github.com/user-attachments/assets/36958222-76c1-4030-adaa-d71188c98a68" />
 
 
 # First Five Minutes
