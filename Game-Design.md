@@ -26,7 +26,9 @@ One for each art style type
 - RPG smooth: talking scenes with characters
 - puzzles and environment pixel art
 
-Assets:
+
+# Assets
+
 - 2 different rendering cameras (1 for smooth art, 2 for pixel art)
 - 2 suspect characters (Jestar and Briar)
 - 3 menus (main, pause and evidence)
