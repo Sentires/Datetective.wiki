@@ -26,6 +26,16 @@ One for each art style type
 - RPG smooth: talking scenes with characters
 - puzzles and environment pixel art
 
+Assets:
+- 2 different rendering cameras (1 for smooth art, 2 for pixel art)
+- 2 suspect characters (Jestar and Briar)
+- 3 menus (main, pause and evidence)
+- Evidence menu (a profile for each suspect and a storage spot for evidence with descriptions of what they are and what they could be while also leaving the choice of who the evidence indicates it could be from up to the player)
+- 3 main tile scenes (office, street, aquarium crime scene)
+- 4 puzzles (paper, maze, electrical, sliding)
+- other UI (dialogue response options, affection and suspicion levels, possibly an evidence level bar later on, pop up instruction and information leading players to what could be done next)
+- Smooth art for dialogue scenes (characters showcasing different emotions)
+
 # Menus
 
 Pause (Esc)
@@ -46,17 +56,17 @@ Main
 - Start Game
 - Exit
 
+
 # Puzzles
 
 Maze
 - Mechanic: Dragging the player with the mouse through the maze
 - In the dark with a torch
-- Goal: To make it out the maze to get to the next puzzle which can help turn the lights on and to avoid hazards so don't get sent back to start of maze
-- Result: Progress to crime scene area and closer to lights being on
+- Goal: To make it out the maze to get to the next puzzle and to avoid hazards so don't get sent back to start of maze
+- Result: Progress to crime scene area
 
 Electrics
 - Mechanic: Dragging wires with a mouse and once all correct and lights are green switching switches in the correct order
-- Result: Turns on the lights for the crime scene
 
 Paper
 - Reconnect teared apart ID Card
