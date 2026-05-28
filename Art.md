@@ -50,6 +50,15 @@ Pixel art scenes are displayed in a fixed top-down angle, with objects on a slig
 Linework in this scale should be no thicker than 1px. Its colour should vary and be based on the surrounding colours (e.g. brown lines for blonde hair) <br>
 Linework does not need to be 100% connected, gaps can be substituted with inner colours to create nicer shapes <br>
 <img width="902" height="378" alt="image" src="https://github.com/user-attachments/assets/52b4c60b-2345-48e5-9a1b-37fe121df8f5" /> <br>
+<br>
+Examples of style matching existing assets <br>
+<img width="885" height="993" alt="DeskStylematch" src="https://github.com/user-attachments/assets/75eeaa4a-ff2a-48d9-a8dc-d05762504726" /> <br>
+<img width="1554" height="724" alt="BookshelfStylematch" src="https://github.com/user-attachments/assets/4979594d-3265-4be7-b7b4-d01e7196e79b" /> <br>
+<img width="1739" height="880" alt="WindowStylematch" src="https://github.com/user-attachments/assets/48994905-73a6-4d03-918d-99e0b70fabc0" /> <br>
+As seen above, coloured lineart was added, and the colour palette was limited (e.g. furniture using matching wood colour) for less visual clutter. <br>
+
+
+
 If working with screen resolution (1080 x 1920) the 1 pixel rule is not applicable, in this case, import an existing asset drawn in 64px x 64px, upscale it to the desired size, and use the thickness of the upscaled lines as reference. Due to how Aseprite upscaling works, the lines will likely be inconsistent in thickness, and you may need to use your own judgement to find a middle ground between the different thicknesses <br>
 <img width="904" height="591" alt="image" src="https://github.com/user-attachments/assets/5adcfc8c-008e-4efc-9abc-e2f879386ec4" /> <br>
 <img width="896" height="521" alt="image" src="https://github.com/user-attachments/assets/30a9199a-248f-49e0-89aa-f6c6411f0ff0" /> <br>
