@@ -63,4 +63,17 @@ When you open and use the repository in Unity (or make changes in the folder its
 
 Due to the collaborative nature of our project, you should always alert others when you intend on modifying files and pushing changes. If two people modify and push the same file, the second person will experience a 'conflict' that needs to be resolved. For complex file types like art, scenes and prefabs, this usually results in somebody losing their work. Use the game-repo-activity channel to inform others if a folder/file is currently being worked on.
 
-Before you commit changes, ALWAYS double check what items you've selected for the check-boxes. Most people in the team will only add, remove or modify specific files like art assets, therefore they should only select and commit those listed changes. It's especially important that you avoid committing changes to scenes, prefabs or Unity project settings unless you've been assigned that task. Feel free to ask the tech lead if you're unsure about what changes you should commit.
+Before you commit changes, ALWAYS double check what items you've selected for the check-boxes. Most people in the team will only add, remove or modify specific files like art assets, therefore they should only select and commit those listed changes. It's especially important that you avoid committing changes to scenes, prefabs or Unity project settings unless you've been assigned that task. Feel free to ask the tech lead if you're unsure about what changes you should commit. For many assets/files and folders, you'll also see a '.meta' version. If your changed item is accompanied by one of these, you should select both. Unity relies on these .meta files to correctly interpret its accompanied file or folder.
+
+# Unity folder structure
+Most team members will only interact with the 'Assets' folder in file explorer or Unity, however subfolders can change as the project grows.
+Currently (11/08/2026), you should know the following folders and their purposes:
+* Art - Artwork/sprites, animations, materials, etc. Currently, we do not store map-related assets here.
+* InkDialogue - Anything related to .ink narrative files.
+* Prefabs - Mainly stores objects we've configured from scripts, assets and components. Avoid unless your task includes modifying these.
+* Resources - Currently used for script-relevant assets, most members can ignore this.
+* Scenes - Game scenes are configured with maps, characters and a lot of other complex data. Avoid unless your task includes modifying these.
+* Scripts - C# scripts and other niche code/configs.
+* Tilesetter - Used to import raw RPG maps from Tilesetter. These files typically get derived into map prefabs, so consult with our designed Unity developers before removing or modifying these files.
+* Settings - Various configs integral to the game's core functionality.
+* TextMesh Pro - Various resources used for text fonts, shaders and emoticons.
