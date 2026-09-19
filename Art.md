@@ -78,6 +78,7 @@ For line width consistency, all assets have been drawn with this brush set to 17
 Rendering uses any paintbrush with pressure sensitivity to fade out colours. In Procreate, the default 'Flat Brush' from the painting category is used. <br>
 <img width="404" height="258" alt="image" src="https://github.com/user-attachments/assets/44721510-cec0-482c-8796-32288455a6b6" /> <br>
 RENDERED EXAMPLE <br>
+– <br>
 <img width="674" height="707" alt="image" src="https://github.com/user-attachments/assets/15f2f57f-f63d-4348-b1ba-a362ade0b87f" /> <br>
 – <br>
 RENDERING ELEMENTS TO TAKE NOTE OF FOR A CONSISTENT STYLE <br>
