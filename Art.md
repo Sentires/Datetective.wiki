@@ -72,13 +72,15 @@ Asset files should be larger than their proportionate size on the screen (1920px
 <img width="540" height="494" alt="image" src="https://github.com/user-attachments/assets/6066df07-52cd-43b7-9eb9-5c39edaff8ec" /> <br>
 E.g. this sprite will only take up roughly a third of the screen’s height, around 360px tall, yet the original file is 1103px tall <br>
 BRUSHES <br>
+- <br>
 Linework uses the custom brush 'soft sketch doo :3' which can be found [here](https://staspro1.gumroad.com/l/freesketchbrush) <br>
 For line width consistency, all assets have been drawn with this brush set to 17% sizing while working on illustrations sized approximately 1500 x 2500 pixels. <br>
 Rendering uses any paintbrush with pressure sensitivity to fade out colours. In Procreate, the default 'Flat Brush' from the painting category is used. <br>
 <img width="404" height="258" alt="image" src="https://github.com/user-attachments/assets/44721510-cec0-482c-8796-32288455a6b6" /> <br>
 RENDERED EXAMPLE <br>
 <img width="674" height="707" alt="image" src="https://github.com/user-attachments/assets/15f2f57f-f63d-4348-b1ba-a362ade0b87f" /> <br>
-Rendering elements to take note of for a consistent style <br>
+- <br>
+RENDERING ELEMENTS TO TAKE NOTE OF FOR A CONSISTENT STYLE <br>
 - all shadows are cel shaded, utilising the pressure sensitivity of the flat bruh to taper out the ends of blocks of shadows for a softer look <br>
 - outer linework is the darkest colour (brown/black), and inner linework is coloured to match surrounding elements (e.g. dark red lines around pale skintones to make them warmer) <br>
 - hair highlights are rendered consistently across all characters with straight her. Shape is achieved by erasing crescent shapes into rectangles. Textured hair such as Dakota's should be left without highlights as these hair types do not reflect light the same way <br>
