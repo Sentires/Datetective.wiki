@@ -77,7 +77,7 @@ For line width consistency, all assets have been drawn with this brush set to 17
 Rendering uses any paintbrush with pressure sensitivity to fade out colours. In Procreate, the default 'Flat Brush' from the painting category is used. <br>
 <img width="404" height="258" alt="image" src="https://github.com/user-attachments/assets/44721510-cec0-482c-8796-32288455a6b6" /> <br>
 RENDERED EXAMPLE <br>
-<img width="674" height="707" alt="image" src="https://github.com/user-attachments/assets/15f2f57f-f63d-4348-b1ba-a362ade0b87f" />
+<img width="674" height="707" alt="image" src="https://github.com/user-attachments/assets/15f2f57f-f63d-4348-b1ba-a362ade0b87f" /> <br>
 Rendering elements to take note of for a consistent style <br>
 - all shadows are cel shaded, utilising the pressure sensitivity of the flat bruh to taper out the ends of blocks of shadows for a softer look <br>
 - outer linework is the darkest colour (brown/black), and inner linework is coloured to match surrounding elements (e.g. dark red lines around pale skintones to make them warmer) <br>
