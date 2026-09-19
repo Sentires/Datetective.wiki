@@ -23,7 +23,7 @@ Areas and props related to Briar should reflect this aesthetic to an extent. <br
 
 
 <img width="1044" height="409" alt="image" src="https://github.com/user-attachments/assets/9272b018-374b-4fd7-9f62-d83554525be7" />
-CLOWN – JESTAR (civilian name TBA) <br>
+CLOWN – JESTAR (CAESAR) <br>
 An up-and-coming clown who somehow wound up getting a job in an aquarium of all places. He’s a bit timid for the type of role he aims to play, but he’s got the spirit!
 Areas and props related to Jestar should reflect this aesthetic to an extent. <br>
 – <br>
@@ -71,4 +71,5 @@ When upscaling, please correct any glaring errors as shown above. Upscaled sprit
 Asset files should be larger than their proportionate size on the screen (1920px x 1080px) rather than smaller, as scaling down does not create blurry assets the way scaling up does <br>
 <img width="540" height="494" alt="image" src="https://github.com/user-attachments/assets/6066df07-52cd-43b7-9eb9-5c39edaff8ec" /> <br>
 E.g. this sprite will only take up roughly a third of the screen’s height, around 360px tall, yet the original file is 1103px tall <br>
-INFORMATION REGARDING BRUSHES TO USE TBA NEXT SEMESTER AS CURRENT ASSETS ARE JUST PLACEHOLDERS
+BRUSHES
+Linework uses the custom brush 'soft sketch doo :3' which can be found [here](https://staspro1.gumroad.com/l/freesketchbrush)
