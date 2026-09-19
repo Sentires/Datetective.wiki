@@ -27,7 +27,7 @@ CLOWN – JESTAR (civilian name TBA) <br>
 An up-and-coming clown who somehow wound up getting a job in an aquarium of all places. He’s a bit timid for the type of role he aims to play, but he’s got the spirit!
 Areas and props related to Jestar should reflect this aesthetic to an extent. <br>
 – <br>
-<img width="2005" height="1080" alt="IMG_7342" src="https://github.com/user-attachments/assets/26f08d73-a3b1-4c22-8703-990ad5a3814e" />
+<img width="1169" height="624" alt="image" src="https://github.com/user-attachments/assets/08473fd2-9974-4f59-8331-75cdcf9583e5" />
 LANDLORD - DAKOTA <br>
 An elusive property manager who leases most of the buildings near the scene of the crime. He has a long history with Juno in the police force that neither of them seem to want to acknowledge.
 Areas and props related to Dakota should reflect this aesthetic to an extent. 
