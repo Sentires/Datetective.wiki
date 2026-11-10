@@ -104,3 +104,89 @@ Their tone is reassuring, but you've never seen their face so serious before.
 
 -> END //Ending instead of looping?
 ```
+
+# Inky Narrative Quests
+
+Players are not locked into interacting with objects/NPCS in a set order unless there is a QUEST and/or PUZZLE trigger blocking them, in which case dialogue will hint towards what the player must accomplish to continue.
+
+The below order of events is written following a possible path if the player were to interact with every possible object/NPC in a given area (beginning from the game’s starting area, OFFICE) before moving on to the next directly accessible area.
+
+OFFICE 
+Interactable objects:
+- Desk(?) (double check where case file is)
+- Corkboard
+- PC (QUEST, PUZZLE)
+- Bin (QUEST)
+- Cabinet
+- Exit Door (add in inky)
+
+Interactable NPCS:
+- N/A
+
+Bin
+Interacting with the Bin prior to the Desk triggers generic flavour text. 
+Interacting with the Bin after interacting with the Desk will prompt the player to complete the PAPER PUZZLE. 
+
+PC 
+Interacting with the PC prior to the Desk triggers generic flavour text. 
+Interacting with the PC after completing the PAPER PUZZLE will unlock further text and access to visuals of the suspects’ case files. 
+
+Once the player has interacted with the PC post-MINIGAME, they will be prompted to exit via the door in the OFFICE, leading into the next area, LAFAYETTE STREET.
+
+LAFAYETTE STREET
+Interactable objects:
+- Front of Bakery
+- Front of Aquarium
+
+Interactable NPCS:
+- Jestar (QUEST)
+
+Jestar
+Interacting with Jestar triggers initial introductory dialogue and gives the player an optional objective to search for and obtain his uniform from within the AQUARIUM. This NPC appears in civilian clothes in his pixel and talk sprites. If the player obtains the uniform and returns to Jestar, new dialogue is triggered as well as a fade in and fade out switching out the civilian sprites for his clown costume sprites. 
+This new dialogue includes branching options for the player to choose between.
+
+(Note to self, ask Jack if having the dialogue branch completed can then remove the option to repeat the dialogue and then instead trigger generic text when attempting to interact with the NPC again) 
+
+BAKERY
+Interactable objects:
+- Counter
+- Lost and Found Box (QUEST)
+- Shelf
+- Table
+- Door to Aquarium
+
+Interactable NPCS:
+- Briar (QUEST)
+
+Lost and Found Box
+If the Lost and Found Box is first interacted with while Briar is in the bakery, generic text plays which ends with a note to the player that they should return to it once Briar has left the area. 
+If the Lost and Found Box is then interacted with once Briar has left the area (triggered by completing dialogue with her), new generic text plays linking it to evidence. 
+If the Lost and Found box is first interacted with after Briar has already left the premise, generic text plays linking it to evidence immediately, with no need to return to it. 
+
+Briar
+Interacting with Briar triggers dialogue with branching options for the player to choose from. 
+
+ALLEYWAY
+Interactable objects:
+- Bakery back door (add in inky)
+- Aquarium back door (add in inky)
+- Fence (QUEST)
+- Breaker (QUEST)
+- Dumpster (PUZZLE)
+- Cardboard Box 
+
+Interactable NPCS
+- N/A
+
+Fence
+Interacting with the Fence prior to entering the AQUARIUM triggers generic flavour text. 
+
+Interacting with the Fence after entering the AQUARIUM and being notified that the breaker needs to be accessed to switch on the power triggers additional text that prompts the player to find a key. 
+
+Interacting with the Fence after obtaining the key unlocks the breaker area. 
+
+Breaker
+Interacting with the Breaker notifies the player that the lights in the AQUARIUM are now on. Re-entering the AQUARIUM results in the assets being changed to the fully lit version of the area.  
+
+Dumpster
+Interacting with the Dumpster triggers the SLIDING PUZZLE. Completing the sliding puzzle results in evidence pixel art appearing on the map and generic text being triggered.
