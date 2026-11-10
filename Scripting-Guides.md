@@ -190,3 +190,62 @@ Interacting with the Breaker notifies the player that the lights in the AQUARIUM
 
 Dumpster
 Interacting with the Dumpster triggers the SLIDING PUZZLE. Completing the sliding puzzle results in evidence pixel art appearing on the map and generic text being triggered.
+
+STORAGE ROOM
+Interactable objects:
+- Locker
+- Flour
+
+Interactable NPCS:
+- N/A
+
+Before begin able to directly access the Aquarium, the player is forced to complete the MAZE PUZZLE. Upon completing said puzzle, they are brought into the storage room, which then leads into the Aquarium rooms. 
+
+AQUARIUM
+Interactable objects:
+- Corpse
+- Police Tape
+- Fish Tank
+- Stage
+- Chairs
+- Clown Costume
+
+Interactable NPCS:
+- N/A
+
+ANDRONE STREET
+
+Interactable objects:
+- Front of Yacht Club
+- Front of Cafe
+- Box Cutter
+
+Interactable NPCS:
+- Dakota (QUEST)
+- Briar (QUEST)
+
+Dakota 
+Interacting with Dakota triggers dialogue with branching options for the player to choose from. 
+If the player has interacted with the Fence prior to interacting with Dakota, generic text will automatically play when on Adrone Street prompting the player to speak with him again to access the key for it. 
+If the player has not interacted with the Fence prior to interacting with Dakota, generic text is triggered when interacting with him again until the Fence has been interacted with and the player returns to Androne Street. 
+
+Briar
+Briar does not appear on Androne Street until the following interactions have been triggered
+- (double check list on inky)
+- Briar in Bakery
+- Box Cutter
+- 
+- 
+-  
+Interacting with Briar triggers the date segment: a fade out which then fades in to a background of the cafe interior instead of Androne Street, and a chain of dialogue with multiple branching options. 
+
+Once the date segment is completed, the player is prompted to return to the end of Lafayette Street to return to the Office. 
+
+OFFICE (return)
+Interactable objects:
+- Corkboard (PUZZLE)
+
+Corkboard
+Interacting with the Corkboard triggers generic flavour text followed by the WIRES PUZZLE. 
+Completing the puzzle results in generic text concluding who the killer is and presenting the player with one final branching option, turning in the culprit or letting them go. 
+Each branch has generic text describing the player’s chosen ending, completing the game.
