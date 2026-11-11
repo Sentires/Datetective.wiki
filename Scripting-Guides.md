@@ -125,10 +125,12 @@ Interactable NPCS:
 - N/A
 
 **Bin**
+<br>
 Interacting with the Bin prior to the Desk triggers generic flavour text. 
 Interacting with the Bin after interacting with the Desk will prompt the player to complete the PAPER PUZZLE. 
 
 **PC**
+<br>
 Interacting with the PC prior to the Desk triggers generic flavour text. 
 Interacting with the PC after completing the PAPER PUZZLE will unlock further text and access to visuals of the suspects’ case files. 
 
@@ -144,6 +146,7 @@ Interactable NPCS:
 - Jestar (QUEST)
 
 **Jestar**
+<br>
 Interacting with Jestar triggers initial introductory dialogue and gives the player an optional objective to search for and obtain his uniform from within the AQUARIUM. This NPC appears in civilian clothes in his pixel and talk sprites. If the player obtains the uniform and returns to Jestar, new dialogue is triggered as well as a fade in and fade out switching out the civilian sprites for his clown costume sprites. 
 This new dialogue includes branching options for the player to choose between.
 
@@ -160,11 +163,13 @@ Interactable NPCS:
 - Briar (QUEST)
 
 **Lost and Found Box**
+<br>
 If the Lost and Found Box is first interacted with while Briar is in the bakery, generic text plays which ends with a note to the player that they should return to it once Briar has left the area. 
 If the Lost and Found Box is then interacted with once Briar has left the area (triggered by completing dialogue with her), new generic text plays linking it to evidence. 
 If the Lost and Found box is first interacted with after Briar has already left the premise, generic text plays linking it to evidence immediately, with no need to return to it. 
 
 **Briar**
+<br>
 Interacting with Briar triggers dialogue with branching options for the player to choose from. 
 
 **ALLEYWAY**
@@ -181,6 +186,7 @@ Interactable NPCS
 - N/A
 
 **Fence**
+<br>
 Interacting with the Fence prior to entering the AQUARIUM triggers generic flavour text. 
 
 Interacting with the Fence after entering the AQUARIUM and being notified that the breaker needs to be accessed to switch on the power triggers additional text that prompts the player to find a key. 
@@ -188,9 +194,11 @@ Interacting with the Fence after entering the AQUARIUM and being notified that t
 Interacting with the Fence after obtaining the key unlocks the breaker area. 
 
 **Breaker**
+<br>
 Interacting with the Breaker notifies the player that the lights in the AQUARIUM are now on. Re-entering the AQUARIUM results in the assets being changed to the fully lit version of the area.  
 
 **Dumpster**
+<br>
 Interacting with the Dumpster triggers the SLIDING PUZZLE. Completing the sliding puzzle results in evidence pixel art appearing on the map and generic text being triggered.
 
 **STORAGE ROOM**
@@ -229,13 +237,13 @@ Interactable NPCS:
 - Briar (QUEST)
 
 **Dakota**
-
+<br>
 Interacting with Dakota triggers dialogue with branching options for the player to choose from. 
 If the player has interacted with the Fence prior to interacting with Dakota, generic text will automatically play when on Adrone Street prompting the player to speak with him again to access the key for it. 
 If the player has not interacted with the Fence prior to interacting with Dakota, generic text is triggered when interacting with him again until the Fence has been interacted with and the player returns to Androne Street. 
 
 **Briar**
-
+<br>
 Briar does not appear on Androne Street until the following interactions have been triggered
 
 - Briar in Bakery
