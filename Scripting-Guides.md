@@ -239,7 +239,7 @@ Interacting with Briar triggers the date segment: a fade out which then fades in
 
 Once the date segment is completed, the player is prompted to return to the end of Lafayette Street to return to the Office. 
 
-**OFFICE (return)**
+**OFFICE (return)** 
 Interactable objects:
 - Corkboard (PUZZLE)
 
