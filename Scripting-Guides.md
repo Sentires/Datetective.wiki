@@ -219,7 +219,6 @@ Interactable NPCS:
 
 **ANDRONE STREET**
 <br>
-
 Interactable objects:
 - Front of Yacht Club
 - Front of Cafe
