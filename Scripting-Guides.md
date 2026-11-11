@@ -134,7 +134,8 @@ Interacting with the PC after completing the PAPER PUZZLE will unlock further te
 
 Once the player has interacted with the PC post-MINIGAME, they will be prompted to exit via the door in the OFFICE, leading into the next area, LAFAYETTE STREET.
 
-**LAFAYETTE STREET**<br>
+**LAFAYETTE STREET**
+<br>
 Interactable objects:
 - Front of Bakery
 - Front of Aquarium
@@ -146,7 +147,8 @@ Interactable NPCS:
 Interacting with Jestar triggers initial introductory dialogue and gives the player an optional objective to search for and obtain his uniform from within the AQUARIUM. This NPC appears in civilian clothes in his pixel and talk sprites. If the player obtains the uniform and returns to Jestar, new dialogue is triggered as well as a fade in and fade out switching out the civilian sprites for his clown costume sprites. 
 This new dialogue includes branching options for the player to choose between.
 
-**BAKERY**<br>
+**BAKERY**
+<br>
 Interactable objects:
 - Counter
 - Lost and Found Box (QUEST)
@@ -165,7 +167,8 @@ If the Lost and Found box is first interacted with after Briar has already left 
 **Briar**
 Interacting with Briar triggers dialogue with branching options for the player to choose from. 
 
-**ALLEYWAY**<br>
+**ALLEYWAY**
+<br>
 Interactable objects:
 - Bakery back door (add in inky)
 - Aquarium back door (add in inky)
@@ -190,7 +193,8 @@ Interacting with the Breaker notifies the player that the lights in the AQUARIUM
 **Dumpster**
 Interacting with the Dumpster triggers the SLIDING PUZZLE. Completing the sliding puzzle results in evidence pixel art appearing on the map and generic text being triggered.
 
-**STORAGE ROOM**<br>
+**STORAGE ROOM**
+<br>
 Interactable objects:
 - Locker
 - Flour
@@ -200,7 +204,8 @@ Interactable NPCS:
 
 Before begin able to directly access the Aquarium, the player is forced to complete the MAZE PUZZLE. Upon completing said puzzle, they are brought into the storage room, which then leads into the Aquarium rooms. 
 
-****AQUARIUM****<br>
+****AQUARIUM****
+<br>
 Interactable objects:
 - Corpse
 - Police Tape
@@ -212,7 +217,8 @@ Interactable objects:
 Interactable NPCS:
 - N/A
 
-**ANDRONE STREET**<br>
+**ANDRONE STREET**
+<br>
 
 Interactable objects:
 - Front of Yacht Club
@@ -240,7 +246,8 @@ Interacting with Briar triggers the date segment: a fade out which then fades in
 
 Once the date segment is completed, the player is prompted to return to the end of Lafayette Street to return to the Office. 
 
-**OFFICE (return)** <br>
+**OFFICE (return)**
+<br>
 Interactable objects:
 - Corkboard (PUZZLE)
 
