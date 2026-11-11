@@ -128,7 +128,7 @@ Interactable NPCS:
 Interacting with the Bin prior to the Desk triggers generic flavour text. 
 Interacting with the Bin after interacting with the Desk will prompt the player to complete the PAPER PUZZLE. 
 
-**PC **
+**PC**
 Interacting with the PC prior to the Desk triggers generic flavour text. 
 Interacting with the PC after completing the PAPER PUZZLE will unlock further text and access to visuals of the suspects’ case files. 
 
@@ -170,8 +170,8 @@ Interacting with Briar triggers dialogue with branching options for the player t
 **ALLEYWAY**
 <br>
 Interactable objects:
-- Bakery back door (add in inky)
-- Aquarium back door (add in inky)
+- Bakery back door
+- Aquarium back door
 - Fence (QUEST)
 - Breaker (QUEST)
 - Dumpster (PUZZLE)
@@ -211,8 +211,8 @@ Interactable objects:
 - Police Tape
 - Fish Tank
 - Stage
-- Chairs
 - Clown Costume
+- Wet footprints
 
 Interactable NPCS:
 - N/A
