@@ -261,6 +261,7 @@ Interactable objects:
 - Corkboard (PUZZLE)
 
 **Corkboard**
+<br>
 Interacting with the Corkboard triggers generic flavour text followed by the WIRES PUZZLE. 
 Completing the puzzle results in generic text concluding who the killer is and presenting the player with one final branching option, turning in the culprit or letting them go. 
 Each branch has generic text describing the player’s chosen ending, completing the game.
