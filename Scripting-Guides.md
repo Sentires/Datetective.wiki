@@ -228,12 +228,12 @@ Interactable NPCS:
 - Dakota (QUEST)
 - Briar (QUEST)
 
-****Dakota****
+**Dakota**
 Interacting with Dakota triggers dialogue with branching options for the player to choose from. 
 If the player has interacted with the Fence prior to interacting with Dakota, generic text will automatically play when on Adrone Street prompting the player to speak with him again to access the key for it. 
 If the player has not interacted with the Fence prior to interacting with Dakota, generic text is triggered when interacting with him again until the Fence has been interacted with and the player returns to Androne Street. 
 
-****Briar****
+**Briar**
 Briar does not appear on Androne Street until the following interactions have been triggered
 
 - Briar in Bakery
