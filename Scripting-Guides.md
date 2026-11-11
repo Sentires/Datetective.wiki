@@ -111,7 +111,8 @@ Players are not locked into interacting with objects/NPCS in a set order unless 
 
 The below order of events is written following a possible path if the player were to interact with every possible object/NPC in a given area (beginning from the game’s starting area, OFFICE) before moving on to the next directly accessible area.
 
-**OFFICE **<br>
+**OFFICE**
+<br>
 Interactable objects:
 - Case File
 - Corkboard
