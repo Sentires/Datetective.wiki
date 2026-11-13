@@ -88,24 +88,26 @@ RENDERING ELEMENTS TO TAKE NOTE OF FOR A CONSISTENT STYLE <br>
 - Irises are rendered with no visible pupils <br>
 
 # Background Process
-Step 1: Gather at least 3 good references for what you want to design
-Step 2: Grab the appropriate size template for the room you are working with off the Repo in the placeholder individual files
-Step 3: Create a photoshop file for the correct size and the entire room for easy exporting and tile importing
-Step 4: Create the room fill out all the base colours and flat areas first that way you can move parts around until they fit and look the best
-Tip: Make your wall and floor borderless so you only need to design one tile that you can copy and paste later
+Step 1: Gather at least 3 good references for what you want to design <br>
+Step 2: Grab the appropriate size template for the room you are working with off the Repo in the placeholder individual files <br>
+Step 3: Create a photoshop file for the correct size and the entire room for easy exporting and tile importing <br>
+Step 4: Create the room fill out all the base colours and flat areas first that way you can move parts around until they fit and look the best <br>
 
-Step 5: Once happy with what you have send a screenshot to the team in art feedback and check they are happy with the room layout and design if they are not apply necessary changes
-Step 6: Repeat Step 5 until you get approval from your team on your design if you get approved first try move on to step 7
-Step 7: Lineart! As explained by the style guide everything requires a 1pixel outline so now is the step you go over everything with a darker colour to outline keeping away from the 4 corners
-Step 8: Now is the time for the rest of the details this includes shading where needed for both lighting and shadows alongside adding extra colour or bits to the flat colour for example adding the patterns on the fish in the aquarium
-Step 9: Once you are done with adding the details send a message and ping your team in art feedback and ask for their thoughts on the project if approved then move to Step 8 if not go back and apply feedback and repeat this step until complete
-Step 10: Now that you have your final design you need to export all the different parts of the background as transparent background assets for every single layer
-Tip: If you designed big parts like the stage export it all as one image as you can import them as one piece into Tilesetter so no need to export every individual tile for big assets
+Tip: Make your wall and floor borderless so you only need to design one tile that you can copy and paste later <br>
 
-Step 11: Create the Tilesetter scene making sure to change the pixel size to 64
-Step 12: Import your assts and create the scene putting everything on its own layer so its easy to make collision stuff for your tech lead. You should already know exactly what your layout is as you needed to get it approved in Step 5 so this shouldn’t need approval from the team
-Step 13: Save the tilesetter file as Scene Name – Tilesetter
-Step 14: Upload all the image assets appropriately named and the tilesetter file onto the Repo under the correct folder for that scene if no folder for it already exists then make one labelled after the scene for example Bakery Inside and Storage Room.
+Step 5: Once happy with what you have send a screenshot to the team in art feedback and check they are happy with the room layout and design if they are not apply necessary changes <br>
+Step 6: Repeat Step 5 until you get approval from your team on your design if you get approved first try move on to step 7 <br>
+Step 7: Lineart! As explained by the style guide everything requires a 1pixel outline so now is the step you go over everything with a darker colour to outline keeping away from the 4 corners <br>
+Step 8: Now is the time for the rest of the details this includes shading where needed for both lighting and shadows alongside adding extra colour or bits to the flat colour for example adding the patterns on the fish in the aquarium <br>
+Step 9: Once you are done with adding the details send a message and ping your team in art feedback and ask for their thoughts on the project if approved then move to Step 8 if not go back and apply feedback and repeat this step until complete <br>
+Step 10: Now that you have your final design you need to export all the different parts of the background as transparent background assets for every single layer <br>
+
+Tip: If you designed big parts like the stage export it all as one image as you can import them as one piece into Tilesetter so no need to export every individual tile for big assets <br>
+
+Step 11: Create the Tilesetter scene making sure to change the pixel size to 64 <br>
+Step 12: Import your assts and create the scene putting everything on its own layer so its easy to make collision stuff for your tech lead. You should already know exactly what your layout is as you needed to get it approved in Step 5 so this shouldn’t need approval from the team <br>
+Step 13: Save the tilesetter file as Scene Name – Tilesetter <br>
+Step 14: Upload all the image assets appropriately named and the tilesetter file onto the Repo under the correct folder for that scene if no folder for it already exists then make one labelled after the scene for example Bakery Inside and Storage Room. <br>
 Step 15: Notify the team by sending a message that you’ve uploaded the assets on discord in the art-repo activity chat
 
 
