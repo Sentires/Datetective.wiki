@@ -87,7 +87,7 @@ RENDERING ELEMENTS TO TAKE NOTE OF FOR A CONSISTENT STYLE <br>
 - hair highlights are rendered consistently across all characters with straight her. Shape is achieved by erasing crescent shapes into rectangles. Textured hair such as Dakota's should be left without highlights as these hair types do not reflect light the same way <br>
 - Irises are rendered with no visible pupils <br>
 
-#Background Process
+# Background Process
 Step 1: Gather at least 3 good references for what you want to design
 Step 2: Grab the appropriate size template for the room you are working with off the Repo in the placeholder individual files
 Step 3: Create a photoshop file for the correct size and the entire room for easy exporting and tile importing
